@@ -16,7 +16,7 @@ export const projects = [
     stack: ["Go", "MongoDB", "Argon2id", "HKDF", "XChaCha20-Poly1305", "Ed25519 JWT"],
     featured: true,
     status: "active",
-    githubUrl: "#",
+    githubUrl: "https://github.com/G6kco/Prover",
     writeupUrl: "#",
   },
 ];
