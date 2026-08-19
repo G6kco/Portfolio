@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-bg: #ffffff;
+  --color-bg-subtle: #f6f8fc;
+  --color-ink: #0b1220;
+  --color-ink-muted: #5b6472;
+  --color-ink-faint: #94a0b3;
+  --color-accent: #2453eb;
+  --color-accent-dark: #16359e;
+  --color-accent-soft: #eaf0ff;
+  --color-border: #e5e9f2;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* thin brand gradient bar pinned to the very top of the viewport */
+.top-bar {
+  height: 3px;
+  background: linear-gradient(90deg, #6d5bd0, var(--color-accent), #6d5bd0);
+}
+
+/* faint dot-grid backdrop used behind the Contact hero */
+.dot-grid {
+  background-image: radial-gradient(var(--color-border) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* small corner-bracket ticks echoing the reference templates' terminal motif */
+.corner-marks {
+  position: relative;
+}
+.corner-marks::before,
+.corner-marks::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  width: 7px;
+  height: 7px;
+  border-bottom: 1.5px solid var(--color-border);
+  pointer-events: none;
+}
+.corner-marks::before {
+  left: 0;
+  border-left: 1.5px solid var(--color-border);
+}
+.corner-marks::after {
+  right: 0;
+  border-right: 1.5px solid var(--color-border);
+}
