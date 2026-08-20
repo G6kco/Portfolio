@@ -2,7 +2,7 @@
 // to the Nav, Hero, Footer, and Contact page automatically.
 export const profile = {
   name: "G6KCO",
-  title: "Scurity Engineer",
+  title: "Security Engineer",
   focus: "Penetration Testing · Network Security · Security Engineer",
   pitch:
     "I break systems to understand how they fail, identify security gaps, and build them back stronger. I focus on penetration testing, network security, and security engineering.",
