@@ -1,5 +1,7 @@
 // Edit this file to personalize the site. Everything here flows through
 // to the Nav, Hero, Footer, and Contact page automatically.
+import resumeUrl from "./Veerendra_C.pdf";
+
 export const profile = {
   name: "G6KCO",
   title: "Security Engineer",
@@ -11,7 +13,7 @@ export const profile = {
   email: "g6kco@proton.me",
   github: "https://github.com/G6kco",
   linkedin: "https://www.linkedin.com/in/veerendra-c-645640334/",
-  resumeUrl: "/resume.pdf",
+  resumeUrl,
   skills: {
     "Offensive Security": ["Network Pentesting", "Web App Pentesting", "Nmap", "Burp Suite"],
     "Network & Infrastructure Security": ["Firewall Configuration", "Network Segmentation","DNS security",],
